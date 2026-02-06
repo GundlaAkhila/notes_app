@@ -1,0 +1,50 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.app {
+    width: 420px;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+h1 {
+    text-align: center;
+}
+
+.note-form input,
+.note-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.note-form button {
+    width: 100%;
+    padding: 10px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.note {
+    background: #eaeaea;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+.note h3 {
+    margin: 0;
+}
+
+.note button {
+    margin-right: 5px;
+    margin-top: 5px;
+}
